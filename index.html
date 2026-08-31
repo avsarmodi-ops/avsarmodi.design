@@ -235,6 +235,24 @@
     .nav-home, .nav-links a { font-size: 14px; }
   }
 
+  /* ============ FOOTER ============ */
+  .site-footer { background: var(--ink); color: var(--ink-text); padding: 56px; }
+  .site-footer-inner { max-width: 1760px; margin: 0 auto; }
+  .footer-label {
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 16px;
+  }
+  .footer-links { display: flex; flex-wrap: wrap; gap: 28px; }
+  .footer-links a { font-size: 16px; font-weight: 500; color: var(--ink-text); }
+  .footer-links a:hover { text-decoration: underline; }
+  @media (max-width: 640px) {
+    .site-footer { padding: 40px 24px; }
+  }
+
   /* ============ CTA BUTTON ============ */
   .cta-button {
     display: inline-block;
@@ -355,6 +373,17 @@
     <a href="case-studies.html" class="cta-button fade-up delay-2">See the case studies →</a>
   </div>
 </section>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <div class="footer-label">Get in touch</div>
+    <div class="footer-links">
+      <a href="mailto:avsarmodi@gmail.com">avsarmodi@gmail.com</a>
+      <a href="tel:+18478146634">847-814-6634</a>
+      <a href="https://www.linkedin.com/in/avsarmodi/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+  </div>
+</footer>
 
 <script>
   (function() {

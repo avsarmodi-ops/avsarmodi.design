@@ -475,6 +475,24 @@
     .nav-home, .nav-links a { font-size: 14px; }
   }
 
+  /* ============ FOOTER ============ */
+  .site-footer { background: #0E1525; color: #F4F2EC; padding: 56px; }
+  .site-footer-inner { max-width: 1100px; margin: 0 auto; }
+  .footer-label {
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: #7FB8E0;
+    margin-bottom: 16px;
+  }
+  .footer-links { display: flex; flex-wrap: wrap; gap: 28px; }
+  .footer-links a { font-size: 16px; font-weight: 500; color: #F4F2EC; }
+  .footer-links a:hover { text-decoration: underline; }
+  @media (max-width: 640px) {
+    .site-footer { padding: 40px 24px; }
+  }
+
   /* ============ PASSWORD GATE ============ */
   .gate-overlay {
     position: fixed;
@@ -864,6 +882,17 @@
     </div>
   </div>
 </section>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <div class="footer-label">Get in touch</div>
+    <div class="footer-links">
+      <a href="mailto:avsarmodi@gmail.com">avsarmodi@gmail.com</a>
+      <a href="tel:+18478146634">847-814-6634</a>
+      <a href="https://www.linkedin.com/in/avsarmodi/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+  </div>
+</footer>
 
 <button class="back-to-top" id="backToTop" aria-label="Back to top">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
