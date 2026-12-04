@@ -7,7 +7,6 @@
     html.portfolio-locked body > :not(.portfolio-access) { display:none!important; }
     html.portfolio-locked body { min-height:100svh; margin:0; background:#101722; color:#f4f5f8; }
     .portfolio-access { position:relative; isolation:isolate; min-height:100svh; display:grid; grid-template-rows:auto 1fr auto; gap:48px; padding:clamp(24px,4vw,64px); box-sizing:border-box; overflow:hidden; font-family:'Instrument Sans',Arial,sans-serif; background:radial-gradient(ellipse at 15% 38%,#1c35494d,transparent 65%),radial-gradient(ellipse at 95% 92%,#51385255,transparent 60%); }
-    .portfolio-access::before { content:''; position:absolute; z-index:-1; width:min(80vw,1000px); aspect-ratio:1; border:1px solid #c2d7ed12; border-radius:50%; left:-30%; top:12%; pointer-events:none; }
     .access-brand { font-size:24px; font-weight:600; letter-spacing:-.03em; }
     .access-layout { width:100%; max-width:1320px; margin:auto; display:grid; grid-template-columns:minmax(0,1.5fr) minmax(280px,1fr); align-items:center; gap:clamp(48px,8vw,140px); padding-block:32px; }
     .portfolio-access .access-kicker { font-size:13px; letter-spacing:.08em; margin:0 0 24px; color:#b7c9d7; }
