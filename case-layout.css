@@ -1,0 +1,347 @@
+/* Final shared case-study rhythm. Presentation colors live in case-themes.css. */
+body.case-page {
+  --case-section-space: clamp(48px, 5vw, 72px);
+  --case-copy-space: 20px;
+  --ui-screen-shadow: 0 3px 8px rgb(0 0 0 / 8%), 0 12px 28px rgb(0 0 0 / 16%);
+}
+body.case-page:not(.about-page) .case-intro { gap: var(--case-copy-space); padding-block: 48px; }
+body.case-page:not(.about-page) .agent-opening .case-intro { padding: 0; }
+body.case-page:not(.about-page) .case-intro h1 { font-size: var(--type-title); line-height: 1.18; }
+body.case-page:not(.about-page) .case-intro .deck { font-size: var(--type-lead); line-height: 1.5; max-width: 64ch; }
+body.case-page:not(.about-page) .case-section { padding-block: var(--case-section-space); gap: var(--case-copy-space); }
+body.case-page:not(.about-page) .case-media-section { gap: clamp(32px, 5vw, 72px); }
+body.case-page:not(.about-page) .case-section h2 { font-size: var(--type-heading); line-height: 1.22; }
+body.case-page:not(.about-page) .case-section h3,
+body.case-page:not(.about-page) .session-version-copy h3 { font-size: var(--type-subheading); line-height: 1.3; }
+body.case-page:not(.about-page) .case-section p:not(.eyebrow, .small-note, .impact-value, .large-stat, .pods-value-label),
+body.case-page:not(.about-page) .session-version-copy > p:last-child { font-size: var(--type-body); line-height: 1.6; }
+body.case-page:not(.about-page) .case-section .small-note,
+body.case-page:not(.about-page) figcaption,
+body.case-page:not(.about-page) .asset-caption { font-size: var(--type-caption); line-height: 1.55; }
+body.case-page .case-media-copy { gap: var(--case-copy-space); }
+body.case-page .case-media-copy p { margin: 0; }
+body.case-page .case-section figure { align-self: center; }
+body.case-page .case-more-body .case-section { padding-block: 24px; }
+
+/* Remove artificial mats and frames; apply depth to the screen itself. */
+body.case-page .vsw-final-screen,
+body.case-page .session-version-visual,
+body.case-page .vsw-workshop-image,
+body.case-page .pods-dashboard,
+body.case-page .agent-response-preview,
+body.case-page .agent-platform-example,
+body.case-page .casino-interaction,
+body.case-page .casino-final-hero {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+body.case-page .case-gif:not(.pods-hero-phone),
+body.case-page .pods-phone-shell,
+body.case-page .pods-dashboard > a > img,
+body.case-page .agent-platform-example > img,
+body.case-page .casino-final-hero > img,
+body.case-page .casino-prototype-frame,
+body.case-page .comparison-stage {
+  border: 0;
+  box-shadow: var(--ui-screen-shadow);
+}
+body.case-page .agent-response-preview img,
+body.case-page .session-recording img,
+body.case-page .pods-dashboard img,
+body.case-page .casino-interaction img { border: 0; box-shadow: none; }
+body.case-page .pods-device-stage .pods-desktop-demo { box-shadow: var(--ui-screen-shadow); }
+body.case-page .pods-phone-shell { padding: 0; background: transparent; }
+body.case-page .vsw-final-screen figcaption,
+body.case-page .pods-dashboard figcaption,
+body.case-page .vsw-workshop-image figcaption,
+body.case-page .casino-interaction figcaption { padding: 12px 0 0; }
+body.case-page .comparison { background: transparent; padding-inline: 0; }
+body.case-page .comparison-content { padding: 0; }
+body.case-page .comparison-content img { border: 0; box-shadow: none; }
+
+/* VSW is a click-through comparison, not a pinned scroll sequence. */
+body.vsw-page .session-story { height: auto; }
+body.vsw-page .session-story--enhanced .session-story-stage { position: static; top: auto; height: auto; display: block; padding-block: 24px; }
+body.vsw-page .session-story--enhanced .session-story-panels { min-height: 0; }
+body.vsw-page .session-story--enhanced .session-story-panel { height: auto; padding-bottom: 0; }
+body.vsw-page .session-story-heading { max-width: 1120px; margin-inline: auto; padding-bottom: 24px; }
+body.vsw-page .session-story-hint { max-width: 1120px; padding-top: 16px; }
+body.case-page .pods-business-rationale p:not(.eyebrow) { font-size: 16px; }
+body.case-page .pods-mobile-concept > p:not(.eyebrow) { font-size: var(--type-body); }
+@media (max-width: 900px) {
+  body.case-page:not(.about-page) .case-media-section { gap: 28px; }
+}
+
+/* Captions sit on the page, never inside a residual colored media frame. */
+html[data-home-theme] body.case-page .vsw-final-screen,
+html[data-home-theme] body.case-page .session-version-visual,
+html[data-home-theme] body.case-page .vsw-workshop-image,
+html[data-home-theme] body.case-page .pods-dashboard,
+html[data-home-theme] body.case-page .agent-response-preview {
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+html[data-home-theme] body.case-page figcaption { background: transparent; border: 0; box-shadow: none; }
+
+/* Text is never treated as a media surface or a highlighted badge. */
+html[data-home-theme] body.case-page :is(.eyebrow, .session-version-credit, .asset-caption, figcaption, .session-story-hint) {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  color: var(--case-muted);
+}
+html[data-home-theme] body.case-page :is(.eyebrow, .session-version-credit) { padding: 0; }
+body.case-page .case-section > p:not(.eyebrow),
+body.case-page .case-more-body > p { max-width: 64ch; }
+body.case-page .section-copy { gap: 20px; }
+body.case-page .case-section > .eyebrow + h2,
+body.case-page .case-media-copy > .eyebrow + h2 { margin-top: -8px; }
+body.case-page .case-section > p + h3 { margin-top: 12px; }
+body.case-page .session-version-copy { gap: 12px; }
+body.case-page .case-at-glance { gap: 8px; }
+body.case-page .case-at-glance p:not(.eyebrow) { max-width: 80ch; }
+body.case-page .agent-response-preview { gap: 12px; }
+body.case-page :is(.vsw-final-screen, .vsw-workshop-image, .pods-dashboard, .casino-interaction, .pods-device-hero, .pods-process-image, .avsar-lead-photo, .avsar-suite-feature, .avsar-photo-grid) figcaption {
+  margin-top: 0;
+  padding: 12px 0 0;
+}
+body.case-page figcaption { max-width: 80ch; }
+body.case-page .case-media-copy h2 { max-width: 24ch; }
+@media (max-width: 640px) {
+  body.case-page:not(.about-page) .case-intro { padding-block: 36px; }
+  body.case-page .site-header nav { gap: 16px; font-size: 14px; }
+}
+
+/* VSW: one reading grid, with each decision and its viewer kept together. */
+body.vsw-page {
+  --case-section-space: 56px;
+  --vsw-content-inset: max(var(--gutter), calc((100% - 1120px) / 2));
+}
+body.vsw-page .case-intro,
+body.vsw-page > main > .case-section,
+body.vsw-page .case-more > summary,
+body.vsw-page .case-more-body {
+  padding-inline: var(--vsw-content-inset);
+}
+body.case-page.vsw-page .case-intro { gap: 16px; }
+body.vsw-page .case-at-glance { margin-top: 8px; padding-top: 16px; }
+body.vsw-page .vsw-final-screen { margin-bottom: 56px; }
+body.vsw-page .vsw-workshop-gallery { max-width: none; margin: 8px 0 0; gap: 24px; align-items: start; }
+body.vsw-page .vsw-workshop-image { align-self: start; }
+body.vsw-page .vsw-workshop-image > a { display: block; aspect-ratio: 16 / 9; }
+body.vsw-page .vsw-workshop-image img { width: 100%; height: 100%; object-fit: contain; }
+body.vsw-page .vsw-workshop + .vsw-design-decision,
+body.vsw-page .vsw-design-decision + .vsw-design-decision { padding-top: 16px; }
+body.vsw-page .vsw-decision-intro { display: flex; flex-direction: column; gap: 12px; max-width: 64ch; }
+body.vsw-page .vsw-decision-intro > p:not(.eyebrow) { margin-top: 4px; }
+body.case-page.vsw-page .vsw-design-decision { gap: 28px; }
+body.vsw-page .vsw-design-decision .session-story { width: 100%; min-width: 0; }
+body.vsw-page .vsw-design-decision .session-story-stage { padding: 0; }
+body.vsw-page .vsw-design-decision .session-story-heading { padding: 0 0 20px; justify-content: flex-end; }
+body.case-page.vsw-page .vsw-design-decision .session-story-panel {
+  gap: 32px;
+  align-items: start;
+  padding: 0;
+}
+body.vsw-page .vsw-design-decision .session-version-copy { padding: 4px 0 0; margin: 0; gap: 12px; }
+body.vsw-page .vsw-design-decision .session-version-visual { margin: 0; }
+body.vsw-page .vsw-design-decision .session-story-hint {
+  width: auto;
+  max-width: none;
+  margin: 0 0 0 calc(35% + 21px);
+  padding: 12px 0 0;
+}
+body.vsw-page .vsw-constraint-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; margin-top: 8px; }
+body.vsw-page .vsw-constraint-grid article { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+body.vsw-page .vsw-constraint-grid h3 { max-width: 28ch; }
+body.vsw-page .vsw-impact-comparison { gap: 32px; padding: 12px 0 8px; }
+body.vsw-page .vsw-impact-comparison > div { gap: 12px; }
+body.vsw-page .vsw-impact-comparison > div + div { padding-left: 32px; }
+body.vsw-page .vsw-impact .testimonial { margin-top: 8px; padding-top: 32px; max-width: 64ch; }
+@media (max-width: 900px) {
+  body.vsw-page .vsw-design-decision .session-story-heading { justify-content: flex-start; }
+  body.case-page.vsw-page .vsw-design-decision .session-story-panel { gap: 24px; }
+  body.vsw-page .vsw-design-decision .session-story-hint { margin-left: 0; }
+}
+@media (max-width: 640px) {
+  body.vsw-page { --case-section-space: 40px; }
+  body.vsw-page .vsw-final-screen { margin-bottom: 40px; }
+  body.vsw-page .vsw-workshop-gallery,
+  body.vsw-page .vsw-constraint-grid { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  body.vsw-page .vsw-design-decision .session-story-heading { padding-bottom: 20px; }
+  body.vsw-page .vsw-impact-comparison { gap: 24px; }
+  body.vsw-page .vsw-impact-comparison > div + div { padding-left: 0; }
+}
+
+/* The same outer grid supports different stories, rather than identical page layouts. */
+body.case-page {
+  --case-content-inset: max(var(--gutter), calc((100vw - 1120px) / 2));
+}
+body.case-page > main > .case-section,
+body.case-page > main > .case-intro,
+body.case-page .agent-opening,
+body.case-page .agent-project-details,
+body.case-page .case-more > summary,
+body.case-page .case-more-body {
+  padding-inline: var(--case-content-inset);
+}
+body.case-page .case-section > h2 { max-width: 30ch; }
+body.case-page .case-media-section > .case-media-copy { align-self: start; }
+body.case-page .case-media-section { align-items: start; }
+body.case-page .case-more-body { padding-bottom: 40px; }
+body.case-page .case-more > summary { padding-block: 24px; }
+body.case-page .case-section :is(.section-copy, .avsar-suite-feature > div) { min-width: 0; }
+body.case-page .avsar-suite-feature > div { display: flex; flex-direction: column; gap: 20px; }
+body.case-page .avsar-suite-feature > div > .eyebrow + h2 { margin-top: -8px; }
+body.case-page .pods-customer-value { margin-top: 4px; }
+body.case-page .pods-business-rationale { margin-top: 32px; }
+body.case-page .agent-baseline { gap: 32px; }
+body.case-page .agent-component-catalog { padding-block: 0; }
+body.case-page .agent-component-catalog > div { gap: 32px; }
+body.case-page .agent-project-details { padding-block: 24px; }
+body.case-page .site-footer { align-items: baseline; flex-wrap: wrap; }
+
+/* Casino's saturated artwork sits on a neutral canvas, with a large playable stage. */
+html[data-home-theme] body.casino-page .case-section.ink:not(.case-section-block) { background: transparent; }
+body.casino-page .case-intro { max-width: none; }
+body.casino-page .case-intro h1 { max-width: 24ch; }
+body.casino-page .casino-final-hero { max-width: 1120px; margin-bottom: 24px; }
+body.casino-page .casino-prototype-frame {
+  max-width: 1120px;
+  --figma-inset-x: 48px;
+  --figma-inset-y: 48px;
+  aspect-ratio: 16 / 9;
+}
+body.casino-page .casino-prototype { gap: 24px; }
+body.casino-page .prototype-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 24px; width: 100%; }
+body.casino-page .prototype-toolbar p { font-size: var(--type-small); max-width: 64ch; }
+body.casino-page .prototype-toolbar button {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 20px;
+  cursor: pointer;
+}
+body.casino-page .prototype-toolbar button:hover { background: var(--case-surface); }
+body.casino-page .casino-prototype-link { font-size: var(--type-caption); }
+@media (max-width: 900px) {
+  body.casino-page .prototype-toolbar { align-items: flex-start; flex-direction: column; gap: 16px; }
+}
+@media (max-width: 640px) {
+  body.case-page .agent-component-catalog > div { gap: 12px; }
+  body.case-page .agent-research-baseline { padding: 24px; }
+  body.case-page .agent-baseline { gap: 24px; }
+  body.case-page .site-footer { gap: 16px 24px; }
+}
+
+/* Apply depth once, to the UI surface itself, never its caption or explanation. */
+html[data-home-theme] body.case-page :is(
+  .case-gif:not(.pods-hero-phone),
+  .comparison-stage,
+  .agent-platform-example > img,
+  .pods-dashboard > a > img,
+  .casino-final-hero > img,
+  .casino-prototype-frame,
+  .pods-phone-shell
+) {
+  box-shadow: var(--ui-screen-shadow);
+  border: 0;
+}
+
+/* Supporting copy has a quieter scale than the main story headings. */
+body.case-page .case-media-section > .case-media-copy { gap: 16px; }
+body.case-page:not(.about-page) .case-media-copy h2 {
+  font-size: clamp(24px, 2vw, 28px);
+  line-height: 1.25;
+  max-width: 25ch;
+}
+body.case-page:not(.about-page) .case-media-copy h3,
+body.case-page:not(.about-page) .session-version-copy h3 {
+  font-size: 20px;
+  line-height: 1.35;
+}
+body.case-page:not(.about-page) .case-media-copy p:not(.eyebrow, .small-note),
+body.case-page:not(.about-page) .session-version-copy > p:last-child {
+  font-size: 16px;
+  line-height: 1.65;
+  max-width: 46ch;
+}
+body.case-page .case-media-copy > p + h3 { margin-top: 8px; }
+@media (max-width: 640px) {
+  body.case-page:not(.about-page) .case-media-copy h3,
+  body.case-page:not(.about-page) .session-version-copy h3 { font-size: 18px; }
+}
+
+/* Parallel phone concepts follow the same supporting-copy scale. */
+body.case-page:not(.about-page) .pods-mobile-concept h3 { font-size: 20px; line-height: 1.35; }
+body.case-page:not(.about-page) .pods-mobile-concept > p:not(.eyebrow) { font-size: 16px; line-height: 1.65; }
+
+/* Inset hairlines mark chapter changes without framing individual screens. */
+body.case-page .case-section-rule { position: relative; }
+body.case-page .case-section-rule::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  inset-inline: var(--case-content-inset);
+  height: 1px;
+  background: var(--line);
+  pointer-events: none;
+}
+body.case-page.vsw-page .vsw-design-decision.case-section-rule { padding-top: 40px; }
+@media (max-width: 640px) {
+  body.case-page.vsw-page .vsw-design-decision.case-section-rule { padding-top: 32px; }
+}
+
+/* Supporting screen descriptions stay compact and consistent. */
+body.case-page:not(.about-page) .pods-mobile-concept h3 { font-size: 18px; line-height: 1.4; margin-bottom: 8px; }
+body.case-page:not(.about-page) .pods-mobile-concept > p:not(.eyebrow) { font-size: 15px; line-height: 1.6; }
+body.case-page .pods-mobile-concept figure { margin: 4px 0 12px; }
+body.case-page .pods-customer-value { margin-top: 16px; padding-top: 12px; }
+body.pods-page[class] .pods-customer-value .pods-value-label { font-size: 12px; line-height: 18px; margin-bottom: 10px; }
+body.pods-page[class] .pods-customer-value li { font-size: 14px; line-height: 1.5; }
+body.case-page .pods-customer-value ul { gap: 10px; }
+html[data-home-theme=light] body.pods-page :is(.pods-mobile-demo, .pods-phone-shell) { --ui-screen-shadow: 0 2px 6px rgb(16 28 44 / 6%), 0 8px 18px rgb(16 28 44 / 10%); }
+html[data-home-theme=dark] body.pods-page :is(.pods-mobile-demo, .pods-phone-shell) { --ui-screen-shadow: 0 3px 8px rgb(0 0 0 / 12%), 0 10px 22px rgb(0 0 0 / 20%); }
+@media (max-width: 760px) {
+  body.case-page:not(.about-page) .pods-mobile-concept > p:not(.eyebrow) { font-size: 16px; }
+}
+
+/* The same contribution summary opens every published case study. */
+body.case-page .case-contribution {
+  display: grid;
+  grid-template-columns: minmax(150px, 1fr) minmax(0, 2fr);
+  gap: 20px 32px;
+  margin: 4px 0 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--case-line, var(--line));
+  max-width: 900px;
+}
+body.case-page .case-contribution dt {
+  margin: 0 0 6px;
+  font-size: 12px;
+  line-height: 20px;
+  font-weight: 600;
+  color: var(--case-muted, inherit);
+}
+body.case-page .case-contribution dd {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--case-ink, inherit);
+}
+body.case-page .case-contribution-context { grid-column: 1 / -1; }
+body.case-page .case-contribution-context dd { color: var(--case-muted, inherit); font-size: 13px; }
+@media (max-width: 600px) {
+  body.case-page .case-contribution { grid-template-columns: 1fr; gap: 16px; }
+}

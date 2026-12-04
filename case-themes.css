@@ -1,0 +1,229 @@
+/* One remembered appearance preference across the home page and every case study.
+   Theme the surrounding canvas, never the artwork or embedded product UI. */
+html[data-home-theme=light] body.case-page {
+  --paper: #fafbfc;
+  --ink: #19212b;
+  --line: #d7dde4;
+  --case-surface: #eef2f6;
+  --case-copy: #414e5d;
+  --case-muted: #59616b;
+  --case-header: rgb(250 251 252 / 96%);
+  --case-canvas: radial-gradient(ellipse at 75% 0%, rgb(220 228 240 / 24%), transparent 48%), linear-gradient(160deg, #fff, #f8fafc);
+  --case-frame: linear-gradient(135deg, #e6edf5, #f1f4f8);
+  --case-selected: #263b4b;
+  --case-selected-ink: #fff;
+  --case-focus: #214e90;
+  --ui-screen-shadow: 0 3px 8px rgb(16 28 44 / 8%), 0 12px 28px rgb(16 28 44 / 14%);
+  color-scheme: light;
+}
+html[data-home-theme=dark] body.case-page {
+  --paper: #090909;
+  --ink: #f3f4f6;
+  --line: #2b2c2f;
+  --case-surface: #111214;
+  --case-copy: #c7c9cd;
+  --case-muted: #adb3bd;
+  --case-header: rgb(9 9 9 / 96%);
+  --case-canvas: radial-gradient(ellipse at 75% 0%, rgb(255 255 255 / 3%), transparent 48%), #090909;
+  --case-frame: linear-gradient(135deg, #202c40, #161d28);
+  --case-selected: #e5eaf1;
+  --case-selected-ink: #17202d;
+  --case-focus: #a3bde6;
+  --ui-screen-shadow: 0 4px 10px rgb(0 0 0 / 18%), 0 16px 32px rgb(0 0 0 / 30%);
+  color-scheme: dark;
+}
+html[data-home-theme] body.case-page {
+  --case-blue-gray: var(--case-surface);
+  background: var(--case-canvas);
+  color: var(--ink);
+}
+html[data-home-theme] .case-page .site-header { background: var(--case-header); border-color: var(--line); }
+html[data-home-theme] .case-page :is(.surface, .ink, .agent-ink, .agent-project-details, .agent-response-preview, .vsw-impact, .light-blue) {
+  background: var(--case-surface);
+  color: var(--ink);
+}
+html[data-home-theme] .case-page :is(.case-intro .deck, .case-intro .role, .case-section p:not(.eyebrow, .impact-value), .case-at-glance p:not(.eyebrow), .case-more-body p, .case-more-body li, .session-version-copy > p:last-child) { color: var(--case-copy); }
+html[data-home-theme] .case-page :is(.eyebrow, .wordmark, .small-note, .secondary, .example-note, .testimonial cite, .asset-caption, figcaption, .session-version-credit, .session-story-hint, .comparison-note, .comparison figcaption, .casino-prototype-link) { color: var(--case-muted); }
+html[data-home-theme] .case-page :is(.agent-system, .case-more, .session-story, .case-more-body, .case-navigation a) { color: var(--ink); background: transparent; }
+html[data-home-theme] .case-page :is(.case-at-glance, .case-more, .case-navigation, .case-offerings > div, .agent-component-catalog > div, .vsw-impact-comparison > div + div, .vsw-impact .testimonial) { border-color: var(--line); }
+/* Media frames are transparent; captions belong to the page canvas. */
+html[data-home-theme] .case-page :is(.vsw-final-screen, .session-version-visual, .vsw-workshop-image) { background: transparent; border: 0; }
+html[data-home-theme] .case-page .session-version-controls button { color: var(--case-copy); }
+html[data-home-theme] .case-page .session-version-controls button[aria-pressed=true] { background: var(--case-selected); color: var(--case-selected-ink); }
+html[data-home-theme] .case-page .vsw-impact-comparison > div:first-child,
+html[data-home-theme] .case-page .vsw-impact-comparison > div:first-child .impact-value { color: var(--case-muted); }
+html[data-home-theme] .case-page .case-placeholder { background: var(--case-frame); color: var(--ink); }
+html[data-home-theme] .case-page .theme-switch { background: transparent; border: 0; }
+html[data-home-theme] .agent-page .agent-opening .agent-response-preview { background: transparent; }
+html[data-home-theme] .case-page :focus-visible { outline-color: var(--case-focus); }
+
+html[data-home-theme=light] .about-page .about-company-kraft { color: #b20e2a; }
+html[data-home-theme=light] .about-page .about-company-salesforce { color: #006fa8; }
+html[data-home-theme=dark] .about-page .about-company-kraft { color: #ff647c; }
+html[data-home-theme=dark] .about-page .about-company-salesforce { color: #36b8f2; }
+html[data-home-theme=dark] .about-page .about-get-in-touch h2 { color: #7fb8e0; }
+
+/* Separate commercial thinking from the customer experience with a quiet blue surface. */
+html[data-home-theme] .pods-page .pods-business-rationale { margin-inline: calc(-1 * var(--case-content-inset)); padding: clamp(32px, 4vw, 56px) var(--case-content-inset); border: 0; border-radius: 0; }
+html[data-home-theme=light] .pods-page .pods-business-rationale { background: #dce7f4; }
+html[data-home-theme=dark] .pods-page .pods-business-rationale { background: #0c111a; }
+
+/* Chapter surfaces borrow from the work without tinting the artwork or captions. */
+html[data-home-theme=light] body.print-page { --case-surface: #f3ece2; }
+html[data-home-theme=dark] body.print-page { --case-surface: #191612; }
+html[data-home-theme=light] body.vsw-page { --case-surface: #edf3f7; }
+html[data-home-theme=dark] body.vsw-page { --case-surface: #10171c; }
+html[data-home-theme=light] body.pods-page { --case-surface: #edf1f5; }
+html[data-home-theme=dark] body.pods-page { --case-surface: #101419; }
+html[data-home-theme=light] body.agent-page { --case-surface: #eff1f4; }
+html[data-home-theme=dark] body.agent-page { --case-surface: #121316; }
+html[data-home-theme=light] body.casino-page { --case-surface: #eff1f3; }
+html[data-home-theme=dark] body.casino-page { --case-surface: #131416; }
+html[data-home-theme] body.case-page .case-section.case-section-block { background: var(--case-surface); }
+html[data-home-theme=light] body.vsw-page .vsw-impact { background: #e3edf4; }
+html[data-home-theme=dark] body.vsw-page .vsw-impact { background: #131b21; }
+
+/* AVSAR's brand is deep aubergine, with a pale violet counterpart. */
+html[data-home-theme=light] body.avsar-page {
+  --paper: #fcfafe;
+  --ink: #291e30;
+  --case-surface: #f1ebf5;
+  --case-copy: #514457;
+  --case-muted: #685a70;
+  --line: #dfd5e5;
+  --case-header: rgb(252 250 254 / 96%);
+  --case-canvas: linear-gradient(150deg, #fdfbfe, #f8f4fa);
+  --case-focus: #69457e;
+}
+html[data-home-theme=dark] body.avsar-page {
+  --paper: #100b15;
+  --ink: #f6f1fa;
+  --case-surface: #1b1323;
+  --case-copy: #d2c7da;
+  --case-muted: #bbaac7;
+  --line: #382b43;
+  --case-header: rgb(16 11 21 / 96%);
+  --case-canvas: radial-gradient(ellipse at 75% 0%, rgb(85 49 110 / 10%), transparent 50%), #100b15;
+  --case-focus: #c9a9e0;
+}
+
+/* Casino: near-black navy derived from the prototype's #032750 backdrop. */
+html[data-home-theme=dark] body.casino-page {
+  --paper: #060f1c;
+  --ink: #eef4ff;
+  --case-surface: #0b1b30;
+  --case-copy: #c4d1e3;
+  --case-muted: #a5b8d0;
+  --line: #23364f;
+  --case-header: rgb(6 15 28 / 96%);
+  --case-canvas: radial-gradient(ellipse at 75% 0%, rgb(3 39 80 / 30%), transparent 55%), #060f1c;
+  --case-focus: #6bbcf2;
+}
+
+/* VSW: blue controls, pale mint selections and cool canvas tones from the UI. */
+html[data-home-theme=light] body.vsw-page {
+  --paper: #fbfdfd;
+  --ink: #192d3a;
+  --case-surface: #edf5f3;
+  --case-copy: #405461;
+  --case-muted: #556975;
+  --line: #d4e3e1;
+  --case-header: rgb(251 253 253 / 96%);
+  --case-canvas: linear-gradient(155deg, #fff, #f3f7fb);
+  --case-selected: #305578;
+  --case-selected-ink: #fff;
+  --case-focus: #305578;
+}
+html[data-home-theme=dark] body.vsw-page {
+  --paper: #0b1418;
+  --ink: #edf6f5;
+  --case-surface: #122226;
+  --case-copy: #c3d5d9;
+  --case-muted: #a4bec4;
+  --line: #2b4249;
+  --case-header: rgb(11 20 24 / 96%);
+  --case-canvas: radial-gradient(ellipse at 75% 0%, rgb(48 85 120 / 12%), transparent 55%), #0b1418;
+  --case-selected: #d7eee7;
+  --case-selected-ink: #193c3c;
+  --case-focus: #9fc9e8;
+}
+html[data-home-theme=light] body.vsw-page .vsw-impact { background: #e2f0eb; }
+html[data-home-theme=dark] body.vsw-page .vsw-impact { background: #142825; }
+
+/* PODS: restrained blue-to-plum gradients echo the prototype's progress bar. */
+html[data-home-theme=light] body.pods-page {
+  --case-canvas: radial-gradient(ellipse at 85% 4%, rgb(104 158 190 / 14%), transparent 38%), radial-gradient(ellipse at 10% 55%, rgb(129 100 153 / 8%), transparent 35%), #fafbfd;
+  --pods-chapter-gradient: linear-gradient(120deg, #edf3f7, #f0edf4);
+  --pods-screen-glow: radial-gradient(ellipse at 30% 45%, rgb(44 139 180 / 17%), transparent 65%), radial-gradient(ellipse at 75% 55%, rgb(132 80 139 / 12%), transparent 65%);
+}
+html[data-home-theme=dark] body.pods-page {
+  --case-canvas: radial-gradient(ellipse at 85% 4%, rgb(37 76 111 / 20%), transparent 38%), radial-gradient(ellipse at 10% 55%, rgb(75 44 83 / 13%), transparent 35%), #090b0f;
+  --pods-chapter-gradient: linear-gradient(120deg, #101923, #17131d);
+  --pods-screen-glow: radial-gradient(ellipse at 30% 45%, rgb(38 101 143 / 22%), transparent 65%), radial-gradient(ellipse at 75% 55%, rgb(116 64 125 / 18%), transparent 65%);
+}
+html[data-home-theme] body.pods-page .case-section:is(.surface, .light-blue) { background: var(--pods-chapter-gradient); }
+html[data-home-theme=light] body.pods-page .pods-business-rationale { background: linear-gradient(120deg, #e3ebf1, #e9e3ee); }
+html[data-home-theme=dark] body.pods-page .pods-business-rationale { background: linear-gradient(120deg, #0b121b, #110e16); }
+html[data-home-theme] body.pods-page .pods-device-hero { position: relative; isolation: isolate; }
+html[data-home-theme] body.pods-page .pods-device-hero::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 3% -2% 10%;
+  background: var(--pods-screen-glow);
+  filter: blur(28px);
+  pointer-events: none;
+}
+
+/* A shared level of depth, with a different color story for each project. */
+html[data-home-theme=light] body.agent-page {
+  --case-canvas: radial-gradient(ellipse at 85% 5%, rgb(127 145 166 / 10%), transparent 42%), #fafbfc;
+  --case-chapter-wash: linear-gradient(120deg, #edf1f4, #f3f1f5);
+}
+html[data-home-theme=dark] body.agent-page {
+  --case-canvas: radial-gradient(ellipse at 85% 5%, rgb(71 86 107 / 12%), transparent 42%), #090a0d;
+  --case-chapter-wash: linear-gradient(120deg, #121820, #17151c);
+}
+html[data-home-theme=light] body.vsw-page {
+  --case-canvas: radial-gradient(ellipse at 85% 5%, rgb(106 160 151 / 10%), transparent 42%), linear-gradient(155deg, #fff, #f3f7fb);
+  --case-chapter-wash: linear-gradient(120deg, #eaf4ef, #edf2f8);
+}
+html[data-home-theme=dark] body.vsw-page {
+  --case-chapter-wash: linear-gradient(120deg, #122420, #12202b);
+}
+html[data-home-theme=light] body.casino-page {
+  --case-canvas: radial-gradient(ellipse at 85% 5%, rgb(11 92 171 / 8%), transparent 42%), #fafbfd;
+  --case-chapter-wash: linear-gradient(120deg, #eaf0f7, #f1f3f6);
+}
+html[data-home-theme=dark] body.casino-page {
+  --case-chapter-wash: linear-gradient(120deg, #0b2038, #0a1424);
+}
+html[data-home-theme=light] body.avsar-page {
+  --case-canvas: radial-gradient(ellipse at 85% 5%, rgb(123 83 147 / 8%), transparent 42%), linear-gradient(150deg, #fdfbfe, #f8f4fa);
+  --case-chapter-wash: linear-gradient(120deg, #eee6f4, #f5eff7);
+}
+html[data-home-theme=dark] body.avsar-page {
+  --case-chapter-wash: linear-gradient(120deg, #24162f, #17101f);
+}
+html[data-home-theme] body:is(.agent-page, .vsw-page, .casino-page, .avsar-page) .case-section:is(.surface, .light-blue, .case-section-block, .agent-outcome) {
+  background: var(--case-chapter-wash);
+}
+html[data-home-theme=light] body.vsw-page .vsw-impact { background: linear-gradient(120deg, #dfeee7, #e5edf6); }
+html[data-home-theme=dark] body.vsw-page .vsw-impact { background: linear-gradient(120deg, #142b25, #14212e); }
+
+/* Dark mode carries the projects' color, rather than falling back to pure black. */
+html[data-home-theme=dark] body.pods-page {
+  --paper: #111a2b;
+  --case-header: rgb(17 26 43 / 96%);
+  --case-canvas: radial-gradient(ellipse at 85% 5%, rgb(47 107 147 / 22%), transparent 45%), linear-gradient(145deg, #132137, #1c172b 65%, #111a2b);
+  --pods-chapter-gradient: linear-gradient(120deg, #192d43, #281e38);
+  --line: #37435a;
+}
+html[data-home-theme=dark] body.pods-page .pods-business-rationale { background: linear-gradient(120deg, #101d30, #1b1428); }
+html[data-home-theme=dark] body.agent-page {
+  --paper: #141a23;
+  --case-header: rgb(20 26 35 / 96%);
+  --case-canvas: radial-gradient(ellipse at 85% 5%, rgb(78 100 126 / 15%), transparent 45%), linear-gradient(150deg, #18222e, #191823);
+  --case-chapter-wash: linear-gradient(120deg, #1d2a37, #252031);
+  --line: #394250;
+}

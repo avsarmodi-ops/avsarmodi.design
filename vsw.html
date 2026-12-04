@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A product design case study: replacing a two-week information wait with daily shelf photos.">
+  <title>Virtual Store Walk — Avsar Modi</title>
+  <link rel="stylesheet" href="portfolio.css?v=20261204-vsw-artwork">
+  <link rel="stylesheet" href="case-study-updates.css?v=20261130-story-edit"><link rel="stylesheet" href="case-themes.css?v=20261203-quiet-depth">
+  <link rel="stylesheet" href="typography.css?v=20261203-type-review">
+  <link rel="stylesheet" href="case-layout.css?v=20261204-contribution">
+  <link rel="stylesheet" href="responsive.css?v=20261204-motion">
+  <script src="portfolio.js?v=20261203-final-pass" defer></script>
+  <script src="scripts/scroll-reveal.js?v=20261204-rhythm" defer></script>
+  <script src="scripts/project-previews.js?v=20261204-no-hover" defer></script>
+  <script>try{document.documentElement.dataset.homeTheme=localStorage.getItem('portfolio-home-theme')==='dark'?'dark':'light'}catch(e){document.documentElement.dataset.homeTheme='light'}</script><script src="scripts/home-theme.js?v=20261202" defer></script>
+</head><body class="case-page vsw-page" id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><a class="brand" href="index.html#home">Avsar Modi.</a><nav aria-label="Main navigation"><a href="index.html#projects">All work</a><a href="about.html">About</a><a href="https://www.linkedin.com/in/avsarmodi/" target="_blank" rel="noopener noreferrer">LinkedIn</a><button class="theme-toggle theme-switch" type="button" role="switch" data-home-theme-toggle aria-label="Dark mode" aria-checked="false"><span class="theme-switch-label">Dark</span><span class="theme-switch-track" aria-hidden="true"><span class="theme-switch-thumb"></span></span></button></nav></header>
+  <main id="main"><header class="case-intro">
+  <p class="eyebrow">Kraft Heinz / Virtual Store Walk</p>
+  <h1>From a two-week wait<br>to daily shelf insight.</h1>
+  <p class="deck">Redesigned a shelf-photo proof of concept so sales teams could review daily store conditions instead of waiting two weeks for information.</p>
+  
+<dl class="case-contribution"><div><dt>My role</dt><dd>Staff Product Designer</dd></div><div><dt>Responsibilities</dt><dd>UX design, filtering and photo-review flows, workshop facilitation, prototyping and component development.</dd></div><div class="case-contribution-context"><dt>Context</dt><dd>Ongoing · Team: product owner, full-stack developer, data scientist, data architect and scrum master.</dd></div></dl></header>
+<figure class="vsw-final-screen"><div class="case-gif" data-case-gif><img src="assets/vsw-case-study/vsw-final-hero-poster.jpg" data-animation="assets/vsw-case-study/vsw-final-hero.gif" data-poster="assets/vsw-case-study/vsw-final-hero-poster.jpg" alt="Final Virtual Store Walk experience: filter the photo gallery, open inline session details, and review shelf imagery and supporting information" width="1200" height="772" loading="eager"><button type="button" hidden>Play animation</button></div><figcaption>The final experience: refine the gallery, open a session, and review shelf details in context.</figcaption></figure>
+<section class="case-section surface case-brief"><p class="eyebrow">Situation &amp; my responsibility</p><h2>A working concept needed a clearer everyday experience.</h2><p>Sales teams previously waited two weeks after a sale for information. VSW brought shelf photos into one application, updated once a day. The original proof of concept worked, but the viewing experience needed refinement.</p><p>As Staff Product Designer, I owned the redesign, focusing on session entry and filtering. I partnered with product, engineering and data specialists on the ongoing application. The original POC was created before my involvement.</p></section><section class="case-section vsw-workshop"><p class="eyebrow">Action / From POC to the first redesign</p><h2>Check the direction before building V1.</h2><p>After the POC, we used Miro workshops to review the proposed V1 with users. “I like, I wish, I wonder” prompts gave them a structured way to respond.</p><p>No major changes emerged, giving us confidence to continue with the direction.</p><div class="vsw-workshop-gallery"><figure class="vsw-workshop-image"><a href="assets/vsw-case-study/workshop-session-detail.png" target="_blank" rel="noopener" aria-label="Open full-size image: Session detail and share-of-shelf review"><img src="assets/vsw-case-study/workshop-session-detail.png" width="2254" height="1214" loading="lazy" alt="Original Miro workshop board reviewing photo detail, the share-of-shelf color palette, and hover details alongside I like, I wish, and I wonder prompts."></a><figcaption>Session detail and share-of-shelf review. Select to view the original board.</figcaption></figure><figure class="vsw-workshop-image"><a href="assets/vsw-case-study/workshop-filtering.png" target="_blank" rel="noopener" aria-label="Open full-size image: Filtering and gallery review"><img src="assets/vsw-case-study/workshop-filtering.png" width="2270" height="1274" loading="lazy" alt="Original Miro workshop board showing the gallery layout, the ability to hide filters, and updated filter controls alongside structured feedback prompts."></a><figcaption>Filtering and gallery review. Select to view the original board.</figcaption></figure></div></section><section class="case-section vsw-design-decision case-section-rule" aria-labelledby="vsw-session-title"><header class="vsw-decision-intro"><p class="eyebrow">Actions / Session entry</p><h2 id="vsw-session-title">Keep the photo and its details connected.</h2><p>I shipped a slide-out version that kept people on the gallery page, then refined the interaction so details opened below the selected photo. The placement made the relationship between the image and its information more explicit.</p></header>
+<section class="session-story session-story--media" data-session-story aria-label="How session entry evolved">
+  <div class="session-story-stage">
+    <header class="session-story-heading"><p class="sr-only">Session entry / Design evolution</p><nav class="session-version-controls" aria-label="Choose a design version" hidden><button type="button" data-session-version="0" aria-pressed="true" aria-controls="session-poc">Original POC</button><button type="button" data-session-version="1" aria-pressed="false" aria-controls="session-v1">My V1 · Slide-out</button><button type="button" data-session-version="2" aria-pressed="false" aria-controls="session-v2">My V2 · Inline</button></nav></header>
+    <div class="session-story-panels">
+      <article class="session-story-panel" id="session-poc" data-session-panel>
+        <figure class="session-version-visual"><div class="case-gif session-recording" data-case-gif><img src="assets/vsw-case-study/session-detail-poc-poster.jpg" data-animation="assets/vsw-case-study/session-detail-poc.gif" data-poster="assets/vsw-case-study/session-detail-poc-poster.jpg" width="1440" height="932" alt="Original VSW proof of concept, before my redesign: selecting a shelf-photo session opens a separate detail view, then returns to the gallery."><button type="button" hidden>Play animation</button></div></figure>
+        <div class="session-version-copy"><p class="session-version-credit">01 / Original POC · Not my design</p><h3>The starting point.</h3><p>The proof of concept already worked. I built on that foundation, focusing on how people opened a photo session and filtered the information.</p></div>
+      </article>
+      <article class="session-story-panel" id="session-v1" data-session-panel>
+        <figure class="session-version-visual"><div class="case-gif session-recording" data-case-gif><img src="assets/vsw-case-study/session-detail-v1-poster.jpg" data-animation="assets/vsw-case-study/session-detail-v1.gif" data-poster="assets/vsw-case-study/session-detail-v1-poster.jpg" width="1440" height="932" alt="My VSW version one redesign: selecting a photo session opens a slide-out detail panel while the session list remains visible."><button type="button" hidden>Play animation</button></div></figure>
+        <div class="session-version-copy"><p class="session-version-credit">02 / My V1 · Shipped</p><h3>Keep people on the page.</h3><p>The slide-out panel let people inspect a session without leaving the gallery. It shipped successfully, but I saw an opportunity to connect each photo more clearly to its details.</p></div>
+      </article>
+      <article class="session-story-panel" id="session-v2" data-session-panel>
+        <figure class="session-version-visual"><div class="case-gif session-recording" data-case-gif><img src="assets/vsw-case-study/session-detail-v2-poster.jpg" data-animation="assets/vsw-case-study/session-detail-v2.gif" data-poster="assets/vsw-case-study/session-detail-v2-poster.jpg" width="1200" height="776" alt="My final VSW redesign: session details open inline below the selected photo, with the gallery and filters still visible."><button type="button" hidden>Play animation</button></div></figure>
+        <div class="session-version-copy"><p class="session-version-credit">03 / My V2 · Final redesign</p><h3>“Opening the aisle.”</h3><p>I placed details directly below the selected photo so people scanning sessions could see which image the information belonged to. This was my design judgment; the earlier version had already shipped successfully.</p></div>
+      </article>
+    </div>
+    <p class="session-story-hint">Choose a version above to compare. Pause the recording to inspect the screen.</p>
+  </div>
+</section>
+
+</section>
+<section class="case-section vsw-design-decision case-section-rule" aria-labelledby="vsw-filter-title"><header class="vsw-decision-intro"><p class="eyebrow">Design decision / Filtering</p><h2 id="vsw-filter-title">Refine the view without losing it.</h2><p>The original filtering modal obscured the photo gallery and required users to build conditional rules. I replaced it with a familiar e-commerce-style approach: visible filters and selections that people could adjust while keeping the photos in view.</p></header>
+<section class="session-story session-story--media" data-session-story aria-label="How filtering changed">
+  <div class="session-story-stage">
+    <header class="session-story-heading"><p class="sr-only">Filtering / Design evolution</p><nav class="session-version-controls" aria-label="Choose a filtering version" hidden><button type="button" data-session-version="0" aria-pressed="true" aria-controls="filter-poc">Original POC</button><button type="button" data-session-version="1" aria-pressed="false" aria-controls="filter-redesign">My redesign</button></nav></header>
+    <div class="session-story-panels">
+      <article class="session-story-panel" id="filter-poc" data-session-panel>
+        <figure class="session-version-visual"><div class="case-gif session-recording" data-case-gif style="--recording-aspect: 1200 / 852"><img src="assets/vsw-case-study/filtering-poc-poster.jpg" data-animation="assets/vsw-case-study/filtering-poc.gif" data-poster="assets/vsw-case-study/filtering-poc-poster.jpg" width="1200" height="858" alt="Original VSW proof-of-concept filtering, before my involvement: a modal with category and retailer conditions combined using AND and OR."><button type="button" hidden>Play animation</button></div></figure>
+        <div class="session-version-copy"><p class="session-version-credit">01 / Original POC · Not my design</p><h3>Building rules behind an overlay.</h3><p>The POC used AND / OR rules to combine filters such as category and retailer. Its modal covered the gallery, hiding the photos people were trying to find.</p></div>
+      </article>
+      <article class="session-story-panel" id="filter-redesign" data-session-panel>
+        <figure class="session-version-visual"><div class="case-gif session-recording" data-case-gif style="--recording-aspect: 1200 / 767"><img src="assets/vsw-case-study/filtering-final-poster.jpg?v=20261202-update" data-animation="assets/vsw-case-study/filtering-final.gif?v=20261202-update" data-poster="assets/vsw-case-study/filtering-final-poster.jpg?v=20261202-update" width="1200" height="772" alt="My final VSW filtering design: selecting categories and brokers in a persistent sidebar, applying selections, and removing selected filter chips while the photo gallery stays visible."><button type="button" hidden>Play animation</button></div></figure>
+        <div class="session-version-copy"><p class="session-version-credit">02 / My redesign</p><h3>Keep filters beside the work.</h3><p>I placed familiar e-commerce-style filters beside the photos. Visible selections let people adjust the search without reopening a modal or losing sight of the gallery.</p></div>
+      </article>
+    </div>
+    <p class="session-story-hint">Choose a version above to compare. Pause the recording to inspect the filters.</p>
+  </div>
+</section>
+
+</section>
+<section class="case-section surface vsw-constraints"><p class="eyebrow">Constraints / Data and design system</p><h2>Work with the inputs. Shape the components.</h2><div class="vsw-constraint-grid"><article><h3>Photo quality was outside our control.</h3><p>Some shelf photos were blurry or skewed. I had to design the viewing experience around those uneven inputs rather than assume every image would arrive clear and consistently framed.</p></article><article><h3>The application needed new component patterns.</h3><p>Many elements I introduced in this React application were new to our design system. I tested and refined the components as VSW took shape, learning which patterns worked in practice.</p></article></div></section><section class="case-section vsw-impact">
+  <p class="eyebrow">Outcomes and impact</p>
+  <h2>Less waiting. More visibility.</h2>
+  <p class="impact-intro">Sales teams can see shelf conditions across retailers without visiting every store.</p>
+  <div class="vsw-impact-comparison" aria-label="Information access before and with Virtual Store Walk">
+    <div><p class="eyebrow">Before / Waiting for information</p><p class="impact-value">2 weeks</p><p>Teams waited two weeks after a sale to get information.</p></div>
+    <div><p class="eyebrow">With Virtual Store Walk</p><p class="impact-value">Daily</p><p>Photos updated once a day, in one application.</p></div>
+  </div>
+  <p class="small-note">Users report saving time through easier access to information. Labor time saved has not been quantified here.</p>
+  <blockquote class="testimonial">“The tool is very useful for teams with retailers across a wide geography. Being able to virtually visit a representative sample of stores and compare their competitors in retail is invaluable.”<cite>— Sales Leader, Kraft Heinz</cite></blockquote>
+</section><section class="case-section case-reflection"><p class="eyebrow">Reflection</p><h2>Test real interactions earlier.</h2><p>Starting again, I would use AI-assisted interactive prototypes to test the flows earlier and resolve interaction questions before development. Because VSW is ongoing, that remains an opportunity for the next iteration.</p></section><details class="case-more"><summary>Product storytelling and supporting context</summary><div class="case-more-body"><h3>Making the product’s value tangible</h3>
+  <p>I partnered with the product owner to develop a video script that translated VSW’s capabilities into concrete sales scenarios, from comparing retailers to checking new-product placement and investigating shelf gaps.</p>
+<h3>What people can use VSW for</h3><ul><li>Compare shelf execution across retailers.</li><li>Review new-product placement in sampled stores.</li><li>Spot shelf gaps that need further investigation.</li></ul></div></details>
+<script src="scripts/case-video.js?v=20261203-below-media" defer></script>
+<nav class="case-navigation" aria-label="Case study navigation"><a href="index.html?discipline=product#projects">Product design projects</a><a href="product-project-2.html">Next: Innovation Insights</a></nav></main>
+  <footer class="site-footer"><span>Avsar Modi</span><span class="example-note">© 2026 Avsar Modi</span><a href="#top">Back to top</a></footer>
+</body></html>

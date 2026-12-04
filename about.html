@@ -1,161 +1,35 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>About — Avsar Modi</title>
-<meta property="og:type" content="website">
-<meta property="og:title" content="About — Avsar Modi">
-<meta property="og:description" content="Staff Product Designer with 11+ years building enterprise, B2B, and consumer products at Kraft Heinz and Salesforce.">
-<meta property="og:url" content="https://avsarmodi.design/about.html">
-<meta property="og:image" content="https://avsarmodi.design/images/og-image.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="About — Avsar Modi">
-<meta name="twitter:description" content="Staff Product Designer with 11+ years building enterprise, B2B, and consumer products.">
-<meta name="twitter:image" content="https://avsarmodi.design/images/og-image.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --paper: #FDFCFA;
-    --ink: #0E1525;
-    --ink-text: #F4F2EC;
-    --ink-text-dim: rgba(244,242,236,0.7);
-    --accent: #7FB8E0;
-    --clay: #B5552F;
-    --line-dark: rgba(244,242,236,0.14);
-  }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body {
-    background: var(--ink);
-    color: var(--ink-text);
-    font-family: 'Inter', sans-serif;
-    -webkit-font-smoothing: antialiased;
-  }
-  a { color: inherit; text-decoration: none; }
-  img { max-width: 100%; height: auto; display: block; }
-
-  /* ============ NAV ============ */
-  .nav {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 32px 56px;
-    background: var(--ink);
-  }
-  .nav-home { font-size: 17px; font-weight: 500; color: var(--ink-text); }
-  .nav-links { display: flex; align-items: center; gap: 48px; }
-  .nav-links a { font-size: 17px; font-weight: 500; color: var(--ink-text); text-underline-offset: 6px; }
-  .nav-links a.active { text-decoration: underline; }
-  @media (max-width: 640px) {
-    .nav { padding: 20px 24px; }
-    .nav-links { gap: 20px; }
-    .nav-home, .nav-links a { font-size: 14px; }
-  }
-
-  /* ============ ABOUT ============ */
-  .about-section { padding: 110px 56px 130px; }
-  .about-inner {
-    max-width: 1100px;
-    margin: 0 auto;
-  }
-  .about-inner h1 {
-    font-family: 'Fraunces', serif;
-    font-weight: 500;
-    font-size: clamp(34px, 4.5vw, 56px);
-    line-height: 1.1;
-    letter-spacing: -0.01em;
-    margin-bottom: 40px;
-  }
-  .about-copy p {
-    font-size: clamp(20px, 1.8vw, 28px);
-    line-height: 1.6;
-    color: var(--ink-text-dim);
-    margin-bottom: 24px;
-  }
-  .about-copy a {
-    text-decoration: underline;
-  }
-  .about-copy a.co-kh { color: #C8102E; }
-  .about-copy a.co-sf { color: #00A1E0; }
-
-  /* ============ SCROLL ANIMATIONS ============ */
-  .fade-up {
-    opacity: 0;
-    transform: translateY(28px);
-    transition: opacity 0.65s ease, transform 0.65s ease;
-  }
-  .fade-up.visible { opacity: 1; transform: translateY(0); }
-  .fade-up.delay-1 { transition-delay: 0.1s; }
-
-  @media (max-width: 860px) {
-    .about-section { padding: 60px 24px 100px; }
-  }
-
-  /* ============ CONTACT ============ */
-  .contact-block { margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--line-dark); }
-  .contact-label {
-    font-size: 13px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    font-weight: 700;
-    color: var(--accent);
-    margin-bottom: 20px;
-  }
-  .contact-links { display: flex; flex-wrap: wrap; gap: 32px; }
-  .contact-links a { font-size: clamp(18px, 1.6vw, 24px); font-weight: 500; color: var(--ink-text); }
-  .contact-links a:hover { text-decoration: underline; }
-</style>
-</head>
-<body>
-
-<nav class="nav">
-  <a href="index.html" class="nav-home">Home</a>
-  <div class="nav-links">
-    <a href="case-studies.html">Case Studies</a>
-    <a href="about.html" class="active">About Me</a>
-    <a href="https://www.linkedin.com/in/avsarmodi/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-  </div>
-</nav>
-
-<section class="about-section">
-  <div class="about-inner">
-    <h1 class="fade-up">Hi, I'm Avsar!</h1>
-    <div class="about-copy fade-up delay-1">
-      <p>I'm a Staff Product Designer with 11+ years building enterprise, B2B, and consumer products. I'm at my best framing the real problem behind the ask, then turning that into a story, whether that's a shipped product, an executive presentation, or a demo that makes a vision tangible.</p>
-      <p>I enjoy tackling complex challenges, aligning design with business needs, and bringing teams together to build impactful design.</p>
-      <p>Currently, at <a href="https://www.kraftheinzcompany.com/" target="_blank" rel="noopener noreferrer" class="co-kh">Kraft Heinz</a>, I lead the design of Virtual Store Walk, a real-time shelf analytics platform I took from early proof of concept to a tool used by 500+ sales team members weekly, replacing spreadsheets with live, actionable insight.</p>
-      <p>AI is embedded into how I work day to day — I use tools like ChatGPT, Claude, and Figma Make to speed up ideation, communicate motion intent to engineers, and move faster from concept to review.</p>
-      <p>Before that, at <a href="https://www.salesforce.com/" target="_blank" rel="noopener noreferrer" class="co-sf">Salesforce</a>, I partnered with Fortune 500 customers across retail, travel, and hospitality, from a unified platform vision presented to the C-suite at PODS to a Las Vegas-themed prototype built in a single week for a resort casino executive.</p>
-      <p>Outside of work, I'm an explorer of all things well-designed—whether that's sleek packaging, inspiring interiors, or the perfect pair of sneakers. You'll often find me discovering new restaurants and bars or uncovering gems in and around Chicago.</p>
-    </div>
-
-    <div class="contact-block fade-up delay-2">
-      <div class="contact-label">Get in touch</div>
-      <div class="contact-links">
-        <a href="mailto:avsarmodi@gmail.com">avsarmodi@gmail.com</a>
-        <a href="tel:+18478146634">847-814-6634</a>
-      </div>
-    </div>
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Avsar Modi, Staff Product Designer working across enterprise products, AI experiences and graphic design.">
+  <title>About — Avsar Modi</title>
+  <link rel="stylesheet" href="portfolio.css?v=20261204-vsw-artwork">
+  <link rel="stylesheet" href="case-study-updates.css?v=20261130-story-edit"><link rel="stylesheet" href="case-themes.css?v=20261203-quiet-depth">
+  <link rel="stylesheet" href="typography.css?v=20261203-type-review">
+  <link rel="stylesheet" href="case-layout.css?v=20261204-contribution">
+  <link rel="stylesheet" href="responsive.css?v=20261204-motion">
+  <script src="portfolio.js?v=20261203-final-pass" defer></script>
+  <script src="scripts/scroll-reveal.js?v=20261204-rhythm" defer></script>
+  <script src="scripts/project-previews.js?v=20261204-no-hover" defer></script>
+  <script>try{document.documentElement.dataset.homeTheme=localStorage.getItem('portfolio-home-theme')==='dark'?'dark':'light'}catch(e){document.documentElement.dataset.homeTheme='light'}</script><script src="scripts/home-theme.js?v=20261202" defer></script>
+</head><body class="case-page about-page" id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><a class="brand" href="index.html#home">Avsar Modi.</a><nav aria-label="Main navigation"><a href="index.html#projects">All work</a><a href="about.html" aria-current="page">About</a><a href="https://www.linkedin.com/in/avsarmodi/" target="_blank" rel="noopener noreferrer">LinkedIn</a><button class="theme-toggle theme-switch" type="button" role="switch" data-home-theme-toggle aria-label="Dark mode" aria-checked="false"><span class="theme-switch-label">Dark</span><span class="theme-switch-track" aria-hidden="true"><span class="theme-switch-thumb"></span></span></button></nav></header>
+  <main id="main"><header class="case-intro about-intro">
+  <h1>I make complex ideas easier to understand.</h1>
+  <p class="deck">I’m a Staff Product Designer with 11+ years across product design, experience design, and graphic &amp; print. I bring clear thinking and considered craft to enterprise and AI tools, service visions, and wedding stationery.</p>
+</header>
+<section class="case-section about-story" aria-label="A little about me">
+  <div class="about-copy">
+    <p>At <a class="about-company about-company-kraft" href="https://www.kraftheinzcompany.com/" target="_blank" rel="noopener noreferrer">Kraft Heinz</a>, I’m a Staff Product Designer on the enterprise design team, shaping internal tools and AI experiences that help our teams navigate complexity, make decisions and move their work forward. Previously at <a class="about-company about-company-salesforce" href="https://www.salesforce.com/" target="_blank" rel="noopener noreferrer">Salesforce</a>, I partnered with Fortune 500 customers to turn research into service visions and interactive prototypes. Across both, I care about clear thinking, considered craft and bringing people along with the work.</p>
+    <p>My graphic and print practice includes wedding stationery through <a href="avsar.html">AVSAR</a>. You’ll also find me noticing great packaging, interiors and sneakers—or trying a new restaurant or bar around Chicago.</p>
+    <section class="about-get-in-touch" aria-labelledby="about-contact-title">
+      <h2 id="about-contact-title">Get in touch</h2>
+      <a href="mailto:avsarmodi@gmail.com">avsarmodi@gmail.com</a>
+    </section>
   </div>
 </section>
-
-<script>
-  (function() {
-    var els = document.querySelectorAll('.fade-up');
-    if (!els.length) return;
-    var observer = new IntersectionObserver(function(entries) {
-      entries.forEach(function(entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12 });
-    els.forEach(function(el) { observer.observe(el); });
-  })();
-</script>
-
-</body>
-</html>
+</main>
+  <footer class="site-footer"><span>Avsar Modi</span><span class="example-note">© 2026 Avsar Modi</span><a href="#top">Back to top</a></footer>
+</body></html>

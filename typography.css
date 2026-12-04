@@ -1,0 +1,93 @@
+/* Shared reading scale across the portfolio. Keep discipline-specific font families. */
+:root {
+  --type-title: clamp(32px, 3.6vw, 48px);
+  --type-heading: clamp(26px, 2.5vw, 32px);
+  --type-subheading: 22px;
+  --type-lead: 19px;
+  --type-body: 17px;
+  --type-small: 15px;
+  --type-caption: 14px;
+  --type-label: 12px;
+}
+body[class] .brand { font-size: 20px; line-height: 28px; }
+body[class] .site-header nav, body[class] .site-footer, body[class] .case-navigation { font-size: var(--type-small); line-height: 24px; }
+body[class] .case-intro h1, body[class] .agent-opening h1, body[class] .home-intro h1 { font-size: var(--type-title); line-height: 1.18; }
+body[class] .home-intro h1 { line-height: 1.32; }
+body[class] .case-intro .deck, body[class] .home-intro .intro-copy { font-size: var(--type-lead); line-height: 1.5; }
+body[class] .case-intro .role, body[class] .case-at-glance p { font-size: var(--type-small); line-height: 25px; }
+body[class] .eyebrow, body[class] .case-at-glance .eyebrow, body[class] .session-version-credit { font-size: var(--type-label); line-height: 20px; }
+body[class] .case-section h2, body[class] .context-section h2, body[class] .agent-system > h2 { font-size: var(--type-heading); line-height: 1.22; }
+body[class] .case-section h3, body[class] .case-more-body h3, body[class] .session-version-copy h3, body[class] .decision-list h3, body[class] .agent-annotation h3 { font-size: var(--type-subheading); line-height: 1.3; }
+body[class] .case-section p:where(:not(.eyebrow, .impact-value, .large-stat)),
+body[class] .session-version-copy > p:last-child,
+body[class] .case-more-body > p, body[class] .case-more-body > ul,
+body[class] .case-responsibilities dd, body[class] .case-offerings dd,
+body[class] .need-list dd, body[class] .impact-list dd,
+body[class] .agent-component-catalog p:not(.eyebrow),
+body[class] .agent-annotation p:not(.eyebrow) { font-size: var(--type-body); line-height: 1.55; }
+body[class] .case-section .small-note, body[class] .case-placeholder figcaption,
+body[class] .asset-caption, body[class] .full-media figcaption,
+body[class] .agent-response-preview figcaption { font-size: var(--type-caption); line-height: 22px; }
+body[class] .case-placeholder strong, body[class] .session-image-placeholder strong { font-size: var(--type-subheading); line-height: 1.3; }
+body[class] .case-responsibilities dt, body[class] .baseline-legend,
+body[class] .case-more > summary, body[class] .session-image-placeholder p { font-size: var(--type-small); line-height: 25px; }
+body[class] .case-offerings dt, body[class] .case-use-cases dt,
+body[class] .agent-component-catalog dt, body[class] .need-list dt { font-size: var(--type-subheading); line-height: 1.3; }
+body[class] .case-use-cases dd { font-size: var(--type-body); line-height: 1.55; }
+body[class] .testimonial { font-size: 22px; line-height: 1.5; }
+body[class] .testimonial cite { font-size: 15px; line-height: 24px; padding-top: 20px; }
+body[class] .vsw-impact-comparison .impact-value, body[class] .large-stat { font-size: clamp(44px, 4.45vw, 64px); line-height: 1.1; }
+body[class] .session-version-controls button { font-size: 13px; line-height: 20px; }
+body[class] .session-story-hint { font-size: var(--type-label); line-height: 19px; }
+body[class] .project-caption h2 { font-size: clamp(22px, 1.8vw, 26px); line-height: 1.25; }
+body[class] .project-caption p { font-size: 16px; line-height: 24px; }
+body[class] .category { font-size: 12px; line-height: 18px; }
+
+/* Shared hierarchy includes nested research, supporting lists and image labels. */
+body[class] :is(.case-section, .case-more-body, .session-version-copy) h3 {
+  font-weight: 600;
+  letter-spacing: -.015em;
+}
+body[class] :is(.case-section, .case-more-body) :is(ul, ol) {
+  font-size: var(--type-body);
+  line-height: 1.6;
+}
+body[class] .baseline-legend,
+body[class] .case-section .baseline .secondary {
+  font-size: var(--type-small);
+  line-height: 1.6;
+}
+body[class] .eyebrow,
+body[class] .session-version-credit {
+  font-family: 'Instrument Sans', Arial, sans-serif;
+  font-size: var(--type-label);
+  font-weight: 600;
+  line-height: 1.6;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+body[class] .agent-component-catalog .eyebrow {
+  font-size: var(--type-label);
+  text-transform: uppercase;
+}
+body[class] .session-story-hint {
+  font-size: var(--type-caption);
+  line-height: 1.55;
+}
+body[class] :is(.case-intro h1, .case-section h2, .session-version-copy h3) {
+  text-wrap: balance;
+}
+body[class] :is(figcaption, .asset-caption) {
+  font-size: var(--type-caption);
+  font-weight: 400;
+  line-height: 1.55;
+  letter-spacing: normal;
+  text-transform: none;
+  overflow-wrap: break-word;
+}
+@media (max-width: 640px) {
+  :root { --type-subheading: 20px; --type-lead: 18px; --type-body: 16px; }
+  body[class] .testimonial { font-size: 21px; line-height: 32px; }
+  body.home-page .site-header nav { font-size: 14px; }
+  body.home-page .brand { font-size: 18px; }
+}

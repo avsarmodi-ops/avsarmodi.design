@@ -1,0 +1,101 @@
+/* Final responsive rules shared by the homepage and case studies. */
+html { scroll-padding-top: 116px; }
+html[data-home-theme=dark] { color-scheme: dark; background: #141a23; }
+html[data-home-theme=light] { color-scheme: light; }
+body[class] { min-height: 100svh; display: flex; flex-direction: column; }
+body[class] > main { flex: 1; }
+body[class] > :is(.site-header, .site-footer) { flex-shrink: 0; }
+html:has(body.home-page) { scroll-padding-top: 172px; }
+body[class] :is(main, .case-intro, .case-section, .case-media-copy, .case-more-body, .session-version-copy, .project-card) { min-width: 0; }
+body[class] :is(p, dd, dt, figcaption, h1, h2, h3) { overflow-wrap: break-word; }
+body[class] .brand { flex-shrink: 0; }
+body[class] .site-header nav { align-items: center; flex-wrap: wrap; row-gap: 4px; }
+body[class] .site-header :is(nav a, .theme-switch) { display: inline-flex; align-items: center; min-height: 44px; }
+body[class] :is(.session-version-controls button, .reset-filter, .prototype-toolbar button) { min-height: 44px; }
+body[class] .session-version-controls button { padding: 10px 12px; }
+body[class] .case-gif button { min-height: 36px; padding: 7px 10px; }
+body[class] .pods-hero-phone button { min-height: 32px; min-width: 32px; }
+body[class] .case-navigation a { display: inline-flex; align-items: center; min-height: 44px; }
+body[class] .case-more > summary { min-height: 44px; }
+body.case-page .agent-platform-example > a { display: block; cursor: zoom-in; }
+html[data-home-theme] body.case-page .agent-platform-example > a > img { width: 100%; height: auto; border: 0; box-shadow: var(--ui-screen-shadow); }
+body.case-page .comparison figcaption a { display: inline-flex; align-items: center; min-height: 44px; }
+body[class] .prototype-actions { display: flex; flex-wrap: wrap; gap: 12px; flex-shrink: 0; min-width: 0; max-width: 100%; }
+body[class] .prototype-feedback { font-size: 14px; line-height: 1.5; }
+body.case-page .media-controls { display: flex; justify-content: flex-end; align-items: center; flex-wrap: wrap; gap: 16px; margin-top: 6px; min-height: 32px; }
+body.case-page .media-controls .media-playback {
+  position: static;
+  display: inline-flex;
+  align-items: center;
+  min-width: 44px;
+  min-height: 32px;
+  padding: 4px 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--case-muted);
+  font-size: 12px;
+  line-height: 20px;
+  cursor: pointer;
+}
+body.case-page .media-playback:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+body.case-page .pods-mobile-concept > figure > .media-controls { max-width: 200px; margin-inline: auto; }
+body[class] .casino-prototype-frame:fullscreen { width: 100%; max-width: none; height: 100%; aspect-ratio: auto; background: var(--paper); }
+
+@media (max-width: 1040px) {
+  body.case-page .case-media-section { grid-template-columns: minmax(0, 1fr); }
+  body.case-page .case-media-copy { max-width: 64ch; }
+  body.case-page .case-media-section > figure { max-width: 760px; }
+  body.case-page.agent-page .case-media-section.agent-north-star > .comparison { max-width: 760px; }
+  body.case-page.vsw-page .session-story--media.session-story--enhanced .session-story-panel { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  body.case-page.vsw-page .session-story--media .session-version-copy { grid-column: 1; grid-row: 1; max-width: 64ch; }
+  body.case-page.vsw-page .session-story--media .session-version-visual { grid-column: 1; grid-row: 2; max-width: 760px; margin-inline: auto; }
+  body.case-page.vsw-page .vsw-design-decision .session-story-heading { justify-content: flex-start; }
+  body.case-page.vsw-page .vsw-design-decision .session-story-hint { margin-left: 0; }
+}
+@media (max-width: 900px) {
+  body.case-page.avsar-page .avsar-intro-layout { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  body.case-page.avsar-page .avsar-lead-photo { max-width: 440px; justify-self: center; }
+  body.case-page.avsar-page .avsar-suite-feature { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  body.case-page.avsar-page .avsar-suite-feature > figure { max-width: 520px; justify-self: center; }
+}
+@media (max-width: 640px) {
+  html { scroll-padding-top: 140px; }
+  html:has(body.home-page) { scroll-padding-top: 204px; }
+  body[class] .site-header { padding-block: 12px; flex-wrap: wrap; gap: 4px; }
+  body[class] .site-header .brand { display: inline-flex; align-items: center; min-height: 44px; }
+  body[class] .site-header nav { width: 100%; margin-left: 0; justify-content: space-between; flex-wrap: nowrap; gap: 8px; font-size: 14px; }
+  body[class] .site-header nav a { white-space: nowrap; }
+  body[class] .quick-filters { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; padding-block: 8px; font-size: 12px; }
+  body[class] .quick-filters button { min-width: 0; min-height: 44px; line-height: 1.3; }
+  body[class] .quick-filters .quick-label { display: none; }
+  body.home-page .filter-status { flex-direction: column; align-items: flex-start; gap: 4px; }
+  body.home-page .project-caption { min-height: var(--preview-caption-height, 0px); }
+  body[class] .case-intro h1 br { display: none; }
+  body.case-page .pods-hero-phone button { width: 32px; height: 32px; padding: 0; }
+  body.case-page .case-navigation { flex-direction: column; gap: 4px; }
+  body.case-page .case-navigation a { align-self: flex-start; }
+  body.case-page .comparison-labels span { top: 12px; padding: 6px 10px; font-size: 12px; }
+  body.case-page .comparison-label-before span { left: 12px; }
+  body.case-page .comparison-label-after span { right: 12px; }
+  body[class] .site-footer a { display: inline-flex; align-items: center; min-height: 44px; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  body[class] :is(.site-header a, .case-navigation a, .prototype-toolbar button, .session-version-controls button) { transition: color 160ms ease, background-color 160ms ease, border-color 160ms ease; }
+  body.case-page :is(.avsar-photo-grid, .pods-process-image, .vsw-workshop-image) a img { transition: transform 200ms ease; }
+  body.case-page :is(.avsar-photo-grid, .pods-process-image, .vsw-workshop-image) a:hover img { transform: translateY(-2px); }
+}
+
+/* Quiet feedback gives the work motion without moving the page around. */
+@media (prefers-reduced-motion: no-preference) {
+  body[class],
+  body[class] :is(.site-header, .quick-filters, .project-caption, .case-section, .case-contribution, .case-navigation, .site-footer) {
+    transition: background-color 240ms ease, color 200ms ease, border-color 200ms ease;
+  }
+  body[class] :is(.theme-switch-track, .theme-switch-thumb) { transition: background-color 200ms ease, transform 180ms ease; }
+  body[class] :is(.session-version-controls button, .prototype-actions button, .media-playback) {
+    transition: color 160ms ease, background-color 160ms ease, border-color 160ms ease, opacity 160ms ease;
+  }
+  body[class] :is(.session-version-controls button, .prototype-actions button, .media-playback):active { opacity: .7; }
+}
