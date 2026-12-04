@@ -18,6 +18,7 @@
     .portfolio-access h2 { margin:0 0 10px; font-size:25px; line-height:1.25; font-weight:500; letter-spacing:-.02em; }
     .portfolio-access p { margin:0 0 28px; color:#b6c1ce; font-size:16px; line-height:1.6; }
     .portfolio-access label { display:block; margin-bottom:8px; font-size:14px; }
+    .portfolio-access .access-label { position:absolute; width:1px; height:1px; margin:-1px; padding:0; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
     .portfolio-access input { box-sizing:border-box; width:100%; min-height:52px; padding:12px 14px; border:1px solid #66778a; border-radius:5px; background:#ffffff06; color:#fff; font:inherit; font-size:16px; }
     .portfolio-access input[aria-invalid=true] { border-color:#e7a5a5; }
     .portfolio-access button { width:100%; min-height:50px; margin-top:14px; border:0; border-radius:5px; background:#d7e6ef; color:#142230; font:inherit; font-size:15px; font-weight:600; cursor:pointer; }
@@ -35,7 +36,7 @@
     const gate = document.createElement('section');
     gate.className = 'portfolio-access';
     gate.setAttribute('aria-label', 'Portfolio access');
-    gate.innerHTML = '<div class="access-brand">Avsar Modi.</div><div class="access-layout"><div class="access-intro"><p class="access-kicker">SELECTED WORK / AVSAR MODI</p><h1>I’m a designer working across product design, <strong class="experience-role">experience design</strong>, and <em>graphic &amp; print design.</em></h1></div><form aria-labelledby="access-heading"><h2 id="access-heading">Log in to view my work.</h2><p>Enter the portfolio password to explore.</p><label for="portfolio-password">Portfolio password</label><input id="portfolio-password" type="password" autocomplete="current-password" aria-describedby="access-message" required><button type="submit">View portfolio</button><p class="access-message" id="access-message" role="status" aria-live="polite"></p></form></div><div class="access-footer"><span>Product · Experience · Graphic &amp; print</span><span>Based in Chicago</span></div>';
+    gate.innerHTML = '<div class="access-brand">Avsar Modi.</div><div class="access-layout"><div class="access-intro"><p class="access-kicker">SELECTED WORK / AVSAR MODI</p><h1>I’m a designer working across product design, <strong class="experience-role">experience design</strong>, and <em>graphic &amp; print design.</em></h1></div><form aria-labelledby="access-heading"><h2 id="access-heading">Log in to view my work.</h2><p>Enter the portfolio password to explore.</p><label class="access-label" for="portfolio-password">Password</label><input id="portfolio-password" type="password" placeholder="Password" autocomplete="current-password" aria-describedby="access-message" required><button type="submit">View portfolio</button><p class="access-message" id="access-message" role="status" aria-live="polite"></p></form></div><div class="access-footer"><span>Product · Experience · Graphic &amp; print</span><span>Based in Chicago</span></div>';
 
     document.body.prepend(gate);
     const input = gate.querySelector('input');
