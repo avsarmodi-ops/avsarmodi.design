@@ -5,16 +5,29 @@
   const style = document.createElement('style');
   style.textContent = `
     html.portfolio-locked body > :not(.portfolio-access) { display:none!important; }
-    html.portfolio-locked body { min-height:100svh; margin:0; background:#101923; color:#f4f6f8; }
-    .portfolio-access { min-height:100svh; display:grid; place-items:center; padding:32px 24px; box-sizing:border-box; font-family:'Instrument Sans',Arial,sans-serif; }
-    .portfolio-access form { width:100%; max-width:360px; }
-    .portfolio-access h1 { margin:0 0 12px; font-size:30px; line-height:1.2; letter-spacing:-.03em; }
-    .portfolio-access p { margin:0 0 28px; color:#bac5ce; font-size:16px; line-height:1.5; }
+    html.portfolio-locked body { min-height:100svh; margin:0; background:#101722; color:#f4f5f8; }
+    .portfolio-access { position:relative; isolation:isolate; min-height:100svh; display:grid; grid-template-rows:auto 1fr auto; gap:48px; padding:clamp(24px,4vw,64px); box-sizing:border-box; overflow:hidden; font-family:'Instrument Sans',Arial,sans-serif; background:radial-gradient(ellipse at 15% 38%,#1c35494d,transparent 65%),radial-gradient(ellipse at 95% 92%,#51385255,transparent 60%); }
+    .portfolio-access::before { content:''; position:absolute; z-index:-1; width:min(80vw,1000px); aspect-ratio:1; border:1px solid #c2d7ed12; border-radius:50%; left:-30%; top:12%; pointer-events:none; }
+    .access-brand { font-size:24px; font-weight:600; letter-spacing:-.03em; }
+    .access-layout { width:100%; max-width:1320px; margin:auto; display:grid; grid-template-columns:minmax(0,1.5fr) minmax(280px,1fr); align-items:center; gap:clamp(48px,8vw,140px); padding-block:32px; }
+    .portfolio-access .access-kicker { font-size:13px; letter-spacing:.08em; margin:0 0 24px; color:#b7c9d7; }
+    .portfolio-access h1 { margin:0; font-size:clamp(44px,5.6vw,84px); font-weight:500; line-height:1.08; letter-spacing:-.045em; }
+    .portfolio-access h1 span { display:block; }
+    .portfolio-access h1 em { display:block; font-family:'Cormorant Garamond',Georgia,serif; font-weight:400; color:#b8d5e5; letter-spacing:-.035em; }
+    .portfolio-access form { width:100%; max-width:360px; justify-self:end; border-top:1px solid #c5d5e033; padding-top:28px; }
+    .portfolio-access h2 { margin:0 0 10px; font-size:25px; line-height:1.25; font-weight:500; letter-spacing:-.02em; }
+    .portfolio-access p { margin:0 0 28px; color:#b6c1ce; font-size:16px; line-height:1.6; }
     .portfolio-access label { display:block; margin-bottom:8px; font-size:14px; }
-    .portfolio-access input { box-sizing:border-box; width:100%; min-height:48px; padding:12px; border:1px solid #708294; border-radius:6px; background:#192634; color:#fff; font:inherit; font-size:16px; }
-    .portfolio-access button { width:100%; min-height:48px; margin-top:14px; border:0; border-radius:6px; background:#f3f6f9; color:#142230; font:inherit; font-size:15px; font-weight:600; cursor:pointer; }
-    .portfolio-access :focus-visible { outline:2px solid #85caed; outline-offset:4px; }
+    .portfolio-access input { box-sizing:border-box; width:100%; min-height:52px; padding:12px 14px; border:1px solid #66778a; border-radius:5px; background:#ffffff06; color:#fff; font:inherit; font-size:16px; }
+    .portfolio-access input[aria-invalid=true] { border-color:#e7a5a5; }
+    .portfolio-access button { width:100%; min-height:50px; margin-top:14px; border:0; border-radius:5px; background:#d7e6ef; color:#142230; font:inherit; font-size:15px; font-weight:600; cursor:pointer; }
+    .portfolio-access button:hover { background:#edf6fb; }
+    .portfolio-access button:disabled { cursor:wait; opacity:.65; }
+    .portfolio-access :focus-visible { outline:2px solid #a0d4f0; outline-offset:4px; }
     .portfolio-access .access-message { min-height:24px; margin:12px 0 0; color:#ffbfbe; font-size:14px; }
+    .access-footer { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px 24px; border-top:1px solid #c5d5e020; padding-top:20px; color:#9caebf; font-size:13px; line-height:1.6; }
+    @media(max-width:760px) { .portfolio-access { gap:32px; } .access-layout { grid-template-columns:1fr; gap:48px; padding-block:16px; } .portfolio-access form { justify-self:start; max-width:420px; } .portfolio-access h1 { font-size:clamp(44px,8vw,62px); } }
+    @media(prefers-reduced-motion:no-preference) { .access-layout { animation:access-arrive 700ms cubic-bezier(.22,1,.36,1) both; } .portfolio-access button,.portfolio-access input { transition:background-color 180ms ease,border-color 180ms ease; } @keyframes access-arrive { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:translateY(0); } } }
   `;
   document.head.append(style);
   document.documentElement.classList.add('portfolio-locked');
@@ -22,7 +35,8 @@
     const gate = document.createElement('section');
     gate.className = 'portfolio-access';
     gate.setAttribute('aria-label', 'Portfolio access');
-    gate.innerHTML = '<form><h1>Avsar Modi.</h1><p>Enter the password to view my portfolio.</p><label for="portfolio-password">Password</label><input id="portfolio-password" type="password" autocomplete="current-password" required><button type="submit">View portfolio</button><p class="access-message" role="status" aria-live="polite"></p></form>';
+    gate.innerHTML = '<div class="access-brand">Avsar Modi.</div><div class="access-layout"><div class="access-intro"><p class="access-kicker">SELECTED WORK / AVSAR MODI</p><h1><span>Clear thinking.</span><em>Considered craft.</em></h1></div><form aria-labelledby="access-heading"><h2 id="access-heading">Take a closer look.</h2><p>A selection of work across products, experiences and print.</p><label for="portfolio-password">Portfolio password</label><input id="portfolio-password" type="password" autocomplete="current-password" aria-describedby="access-message" required><button type="submit">View portfolio</button><p class="access-message" id="access-message" role="status" aria-live="polite"></p></form></div><div class="access-footer"><span>Product · Experience · Graphic &amp; print</span><span>Based in Chicago</span></div>';
+
     document.body.prepend(gate);
     const input = gate.querySelector('input');
     const message = gate.querySelector('.access-message');
