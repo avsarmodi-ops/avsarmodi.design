@@ -13,6 +13,7 @@
     .portfolio-access h1 { margin:0; font-size:clamp(36px,4.4vw,64px); font-weight:500; line-height:1.08; letter-spacing:-.045em; }
     .portfolio-access h1 span { display:block; }
     .portfolio-access h1 em { display:block; font-family:'Cormorant Garamond',Georgia,serif; font-weight:400; color:#b8d5e5; letter-spacing:-.035em; }
+    .portfolio-access .experience-role { font-family:'IBM Plex Mono',monospace; font-size:.9em; font-weight:400; letter-spacing:-.035em; }
     .portfolio-access form { width:100%; max-width:360px; justify-self:end; border-top:1px solid #c5d5e033; padding-top:28px; }
     .portfolio-access h2 { margin:0 0 10px; font-size:25px; line-height:1.25; font-weight:500; letter-spacing:-.02em; }
     .portfolio-access p { margin:0 0 28px; color:#b6c1ce; font-size:16px; line-height:1.6; }
@@ -34,7 +35,7 @@
     const gate = document.createElement('section');
     gate.className = 'portfolio-access';
     gate.setAttribute('aria-label', 'Portfolio access');
-    gate.innerHTML = '<div class="access-brand">Avsar Modi.</div><div class="access-layout"><div class="access-intro"><p class="access-kicker">SELECTED WORK / AVSAR MODI</p><h1>I’m a designer working across product design, experience design, and <em>graphic &amp; print design.</em></h1></div><form aria-labelledby="access-heading"><h2 id="access-heading">Log in to view my work.</h2><p>Enter the portfolio password to explore.</p><label for="portfolio-password">Portfolio password</label><input id="portfolio-password" type="password" autocomplete="current-password" aria-describedby="access-message" required><button type="submit">View portfolio</button><p class="access-message" id="access-message" role="status" aria-live="polite"></p></form></div><div class="access-footer"><span>Product · Experience · Graphic &amp; print</span><span>Based in Chicago</span></div>';
+    gate.innerHTML = '<div class="access-brand">Avsar Modi.</div><div class="access-layout"><div class="access-intro"><p class="access-kicker">SELECTED WORK / AVSAR MODI</p><h1>I’m a designer working across product design, <strong class="experience-role">experience design</strong>, and <em>graphic &amp; print design.</em></h1></div><form aria-labelledby="access-heading"><h2 id="access-heading">Log in to view my work.</h2><p>Enter the portfolio password to explore.</p><label for="portfolio-password">Portfolio password</label><input id="portfolio-password" type="password" autocomplete="current-password" aria-describedby="access-message" required><button type="submit">View portfolio</button><p class="access-message" id="access-message" role="status" aria-live="polite"></p></form></div><div class="access-footer"><span>Product · Experience · Graphic &amp; print</span><span>Based in Chicago</span></div>';
 
     document.body.prepend(gate);
     const input = gate.querySelector('input');

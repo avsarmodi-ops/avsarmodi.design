@@ -91,3 +91,12 @@ body[class] :is(figcaption, .asset-caption) {
   body.home-page .site-header nav { font-size: 14px; }
   body.home-page .brand { font-size: 18px; }
 }
+
+/* A consistent typographic voice for the experience-design discipline. */
+body[class] .experience-role,
+body.home-page .project-card[data-category=experience] .category {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: .9em;
+  font-weight: 400;
+  letter-spacing: -.035em;
+}
