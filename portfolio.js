@@ -15,7 +15,7 @@
   const descriptions = {
     all: subhead.textContent,
     product: 'I shape product direction by turning complex problems into clear opportunities—and bringing teams together to make them real.',
-    experience: 'I turn research into service visions and interactive experiences that help teams see what’s possible and decide where to go next.',
+    experience: 'I shape service direction by connecting customer needs with business opportunities—and aligning teams around a shared vision.',
     graphic: 'I bring typography and illustration into print, working closely with clients and printers to carry an idea through to the finished piece.'
   };
   const getFilter = () => {
