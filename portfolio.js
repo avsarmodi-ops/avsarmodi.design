@@ -14,7 +14,7 @@
   const names = { product: 'product design', experience: 'experience design', graphic: 'graphic & print design' };
   const descriptions = {
     all: subhead.textContent,
-    product: 'I make complex information easier to understand and act on, shaping interfaces, workflows, and how AI communicates.',
+    product: 'I shape product direction by turning complex problems into clear opportunities—and bringing teams together to make them real.',
     experience: 'I turn research into service visions and interactive experiences that help teams see what’s possible and decide where to go next.',
     graphic: 'I bring typography and illustration into print, working closely with clients and printers to carry an idea through to the finished piece.'
   };
